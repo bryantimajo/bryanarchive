@@ -1,0 +1,672 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><title>James Bryan Timajo | BRYAN-ARCHIVE</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"><style>
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #111111;
+    color: white;
+    font-family: 'Inter', sans-serif;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 22px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(17,17,17,0.9);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: #999;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    padding: 100px 5% 50px;
+}
+
+.hero h1 {
+    font-size: clamp(55px, 13vw, 180px);
+    font-weight: 900;
+    line-height: 0.85;
+    letter-spacing: -10px;
+    text-align: center;
+    z-index: 2;
+}
+
+.hero h1 span {
+    color: #777;
+}
+
+.hero img {
+    width: 300px;
+    height: 390px;
+    object-fit: cover;
+    position: absolute;
+    z-index: 1;
+    opacity: 0.65;
+    filter: grayscale(100%);
+}
+
+.hero-info {
+    position: absolute;
+    bottom: 45px;
+    left: 5%;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 120px 7%;
+    border-top: 1px solid #333;
+}
+
+.section-label {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #888;
+    margin-bottom: 25px;
+}
+
+.section-title {
+    font-size: clamp(45px, 8vw, 100px);
+    font-weight: 900;
+    letter-spacing: -5px;
+    line-height: 0.95;
+    margin-bottom: 50px;
+}
+
+/* ABOUT */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.about h2 {
+    font-size: clamp(50px, 8vw, 100px);
+    line-height: 0.9;
+    font-weight: 900;
+}
+
+.about-text {
+    color: #aaa;
+    line-height: 2;
+    font-size: 14px;
+    max-width: 500px;
+}
+
+.about img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    filter: grayscale(100%);
+}
+
+/* PERSONAL INFORMATION */
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.profile-img {
+    width: 100%;
+    filter: grayscale(100%);
+    object-fit: cover;
+}
+
+.info-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.info-item {
+    border-bottom: 1px solid #444;
+    padding: 15px 0;
+}
+
+.info-item small {
+    color: #888;
+    display: block;
+    margin-bottom: 10px;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.info-item p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* EDUCATION */
+
+.education-box {
+    border: 1px solid #444;
+    padding: 40px;
+    margin-top: 30px;
+}
+
+.education-box h3 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.education-box p {
+    color: #aaa;
+    line-height: 2;
+    font-size: 13px;
+}
+
+/* HOBBIES */
+
+.hobby-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.hobby {
+    min-height: 300px;
+    position: relative;
+    overflow: hidden;
+    background: #292929;
+}
+
+.hobby img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    opacity: 0.7;
+    transition: 0.5s;
+}
+
+.hobby:hover img {
+    transform: scale(1.05);
+    opacity: 1;
+    filter: grayscale(0%);
+}
+
+.hobby h3 {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    font-size: 35px;
+    text-transform: uppercase;
+    font-weight: 900;
+}
+
+/* SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.skill {
+    padding: 35px;
+    border: 1px solid #444;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background: white;
+    color: black;
+}
+
+.skill h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.skill p {
+    font-size: 12px;
+    color: #aaa;
+    line-height: 1.8;
+}
+
+.skill:hover p {
+    color: #444;
+}
+
+/* GOALS */
+
+.goals {
+    text-align: center;
+}
+
+.goals h2 {
+    font-size: clamp(40px, 9vw, 110px);
+    font-weight: 900;
+    line-height: 1;
+}
+
+.goals p {
+    max-width: 650px;
+    margin: 40px auto;
+    color: #aaa;
+    line-height: 2;
+}
+
+/* CONTACT */
+
+.contact-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.contact-item {
+    flex: 1;
+    min-width: 200px;
+}
+
+.contact-item small {
+    color: #888;
+    letter-spacing: 2px;
+}
+
+.contact-item p {
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 70px 5%;
+    text-align: center;
+    border-top: 1px solid #333;
+}
+
+footer h2 {
+    font-size: clamp(40px, 9vw, 100px);
+    font-weight: 900;
+}
+
+footer p {
+    font-size: 10px;
+    color: #777;
+    margin-top: 20px;
+    letter-spacing: 2px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    nav {
+        padding: 18px 5%;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 8px;
+    }
+
+    .logo {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        letter-spacing: -4px;
+    }
+
+    .hero img {
+        width: 230px;
+        height: 300px;
+    }
+
+    section {
+        padding: 85px 6%;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-img {
+        max-width: 250px;
+    }
+
+    .info-list {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hobby-grid,
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hobby img {
+        height: 300px;
+    }
+
+    .section-title {
+        letter-spacing: -3px;
+    }
+
+}
+
+/* SMALL MOBILE SCREENS */
+
+@media (max-width: 480px) {
+
+    nav {
+        align-items: flex-start;
+    }
+
+    nav ul {
+        gap: 7px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+
+    nav a {
+        font-size: 7px;
+    }
+
+    .logo {
+        font-size: 11px;
+    }
+
+    .info-list {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+</style></head><body><!-- NAVIGATION --><nav>
+    <div class="logo">BRY-ARC.</div><ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#hobbies">Hobbies</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav><!-- HOME --><div class="hero" id="home">
+
+<h1>
+    BRYAN<br>
+    <span>ARCHIVE</span>
+</h1>
+
+<div class="hero-info">
+    STUDENT • TECHNOLOGY • CREATIVITY
+</div>
+
+</div><!-- ABOUT --><section id="about"><div class="about">
+
+    <h2>
+        STUDENT<br>
+        PROFILE.
+    </h2>
+
+    <div>
+        <p class="section-label">01 / INTRODUCTION</p>
+
+        <p class="about-text">
+            I believe that life is a continuous journey of learning,
+            creating, and discovering. I am James Bryan B. Timajo,
+            an IT student with a curious mind and a passion for
+            exploring new ideas. I enjoy challenging myself,
+            developing new skills, and turning simple experiences
+            into meaningful lessons. Every step I take is part of
+            the person I am working to become.
+        </p>
+    </div>
+
+</div>
+
+</section><!-- PERSONAL INFORMATION --><section id="personal"><p class="section-label">02 / PERSONAL DETAILS</p>
+
+<h2 class="section-title">WHO I AM.</h2>
+
+<div class="info-grid">
+
+    <img src="/images/bryprofile.jpg" class="profile-img" alt="Bryan's Profile Picture">
+
+    <div class="info-list">
+
+        <div class="info-item">
+            <small>FULL NAME</small>
+            <p>James Bryan B. Timajo</p>
+        </div>
+
+        <div class="info-item">
+            <small>BIRTHDAY</small>
+            <p>July 17, 2006</p>
+        </div>
+
+        <div class="info-item">
+            <small>AGE</small>
+            <p>20 Years Old</p>
+        </div>
+
+        <div class="info-item">
+            <small>SEX</small>
+            <p>Male</p>
+        </div>
+
+        <div class="info-item">
+            <small>ADDRESS</small>
+            <p>San Roque, Bato, Catanduanes</p>
+        </div>
+
+        <div class="info-item">
+            <small>COURSE</small>
+            <p>BS Information Technology</p>
+        </div>
+
+        <div class="info-item">
+            <small>YEAR & BLOCK</small>
+            <p>1st Year - BSIT-1B</p>
+        </div>
+
+    </div>
+
+</div>
+
+</section><!-- EDUCATION --><section id="education"><p class="section-label">03 / ACADEMIC JOURNEY</p>
+
+<h2 class="section-title">EDUCATION.</h2>
+
+<div class="education-box">
+
+    <p class="section-label">CURRENT EDUCATION</p>
+
+    <h3>College</h3>
+
+    <p>
+        Catanduanes State University<br>
+        Bachelor of Science in Information Technology<br>
+        1st Year - BSIT-1B
+    </p>
+
+</div>
+
+</section><!-- HOBBIES --><section id="hobbies"><p class="section-label">04 / WHAT I LOVE</p>
+
+<h2 class="section-title">HOBBIES &<br>INTERESTS.</h2>
+
+<div class="hobby-grid">
+
+    <div class="hobby">
+        <img src="/images/painting.jpg" alt="Painting">
+        <h3>Painting</h3>
+    </div>
+
+    <div class="hobby">
+        <img src="/images/reading.jpg" alt="Reading">
+        <h3>Reading</h3>
+    </div>
+
+    <div class="hobby">
+        <img src="/images/gaming.jpg" alt="Gaming">
+        <h3>Gaming</h3>
+    </div>
+
+    <div class="hobby">
+        <img src="/images/sketching.jpg" alt="Sketching">
+        <h3>Sketching</h3>
+    </div>
+
+</div>
+
+</section><!-- SKILLS --><section id="skills"><p class="section-label">05 / MY ABILITIES</p>
+
+<h2 class="section-title">MY SKILLS.</h2>
+
+<div class="skills-grid">
+
+    <div class="skill">
+        <h3>Creativity</h3>
+        <p>Able to explore ideas and create unique designs and concepts.</p>
+    </div>
+
+    <div class="skill">
+        <h3>Knowledge</h3>
+        <p>Basic knowledge of computer literacy.</p>
+    </div>
+
+    <div class="skill">
+        <h3>Programming</h3>
+        <p>Understanding of programming fundamentals and logical thinking.</p>
+    </div>
+
+    <div class="skill">
+        <h3>Problem-Solving</h3>
+        <p>Willingness to analyze challenges and find practical solutions.</p>
+    </div>
+
+</div>
+
+</section><!-- GOALS --><section id="goals"><div class="goals">
+
+    <p class="section-label">06 / FUTURE VISION</p>
+
+    <h2>
+        DREAM<br>
+        BIGGER.<br>
+        GO FURTHER.
+    </h2>
+
+    <p>
+        My ambition is to become more than the person I am today.
+        I want to turn ordinary beginnings into possibilities,
+        pursue things that challenge me, and build a future worth
+        looking back on. For me, success is not just reaching a
+        destination; it's everything I become along the way.
+    </p>
+
+</div>
+
+</section><!-- CONTACT --><section id="contact"><p class="section-label">07 / GET IN TOUCH</p>
+
+<h2 class="section-title">CONTACT ME.</h2>
+
+<div class="contact-content">
+
+    <div class="contact-item">
+        <small>FACEBOOK</small>
+        <p>
+            <a href="https://www.facebook.com/bryralsei"
+               target="_blank">
+                James Bryan Timajo
+            </a>
+        </p>
+    </div>
+
+    <div class="contact-item">
+        <small>EMAIL</small>
+        <p>
+            <a href="mailto:jamesbryantimajo7@gmail.com">
+                jamesbryantimajo7@gmail.com
+            </a>
+        </p>
+    </div>
+
+    <div class="contact-item">
+        <small>INSTAGRAM</small>
+        <p>
+            <a href="https://www.instagram.com/lolxdbry/"
+               target="_blank">
+                @lolxdbry
+            </a>
+        </p>
+    </div>
+
+</div>
+
+</section><!-- FOOTER --><footer><h2>THANK YOU.</h2>
+
+<p>
+    James Bryan B. Timajo<br><br>
+    © 2026 ALL RIGHTS RESERVED.
+</p>
+
+</footer></body>
+</html>
